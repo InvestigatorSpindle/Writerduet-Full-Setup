@@ -6,18 +6,17 @@ WriterDuet — Windows setup and configuration · Premium workspace · Zero nag 
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Writerduet Full** for Windows.
+> **This is the download page.** Use the link below to get **Writerduet Full** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[kuaiuojqdlf.moltora.com](https://kuaiuojqdlf.moltora.com/)** |
-| **Full URL** | `https://kuaiuojqdlf.moltora.com/` |
+| **Direct link** | **[Download](https://earskyrrlxd.seravox.icu/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[kuaiuojqdlf.moltora.com](https://kuaiuojqdlf.moltora.com/)** in your browser
+1. Open **[Download](https://earskyrrlxd.seravox.icu/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
